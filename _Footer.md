@@ -1,0 +1,1 @@
+[中鉢先生のチートシート](https://training.github.com/downloads/ja/github-git-cheat-sheet/)
